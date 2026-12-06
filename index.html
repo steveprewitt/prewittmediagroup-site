@@ -259,11 +259,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .strip img{height:180px}
 }
 .logo img{height:60px;width:auto;display:block;filter:drop-shadow(0 1px 8px rgba(0,0,0,.45))}@media(max-width:700px){.logo img{height:48px}}
+.hero{padding-top:150px}
+@media(max-width:700px){.hero{padding-top:130px}}
+.ye-bar{background:var(--dusk);color:var(--ink);font-size:14px;font-weight:500;text-align:center;padding:9px 44px;position:relative;line-height:1.35}
+.ye-bar a{font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.ye-bar button{position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:20px;line-height:1;cursor:pointer;color:var(--ink);opacity:.7;padding:4px 8px}
+.ye-note{margin-top:28px;padding:18px 20px;border:1px solid var(--dusk);border-radius:var(--r);background:rgba(233,160,75,.08);font-size:15px}
+.ye-note b{color:var(--dusk-2)}
+.ye-note a{color:var(--dusk);font-weight:600;white-space:nowrap}
+@media(max-width:700px){.ye-bar{font-size:13px;padding:8px 40px 8px 14px;text-align:left}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://prewittmediagroup.com/#business","name":"Prewitt Media Group","url":"https://prewittmediagroup.com/","logo":"https://prewittmediagroup.com/img/icon-512.png","image":"https://prewittmediagroup.com/img/og.jpg","description":"Real estate photography, drone aerials, Zillow 3D tours with floor plans, showcase video and reels for agents and property managers in Colorado Springs and the Front Range.","telephone":"+1-719-212-4400","email":"team@prewittmediagroup.com","priceRange":"$125+","address":{"@type":"PostalAddress","addressLocality":"Colorado Springs","addressRegion":"CO","postalCode":"80918","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Colorado Springs"},{"@type":"City","name":"Monument"},{"@type":"City","name":"Falcon"},{"@type":"City","name":"Peyton"},{"@type":"City","name":"Fountain"},{"@type":"City","name":"Manitou Springs"},{"@type":"City","name":"Cripple Creek"},{"@type":"City","name":"Florissant"},{"@type":"City","name":"Calhan"},{"@type":"City","name":"Denver"},{"@type":"AdministrativeArea","name":"Pikes Peak region, Colorado"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Real estate media services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"HDR real estate photography"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Drone aerial photography and video"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Zillow 3D home tours and floor plans"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Listing showcase video"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Vertical social media reels"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Virtual twilight photos"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Rental and property management media"}}]},"knowsAbout":["Real estate photography","Drone photography","3D virtual tours","Floor plans"]},{"@type":"WebSite","@id":"https://prewittmediagroup.com/#website","url":"https://prewittmediagroup.com/","name":"Prewitt Media Group","publisher":{"@id":"https://prewittmediagroup.com/#business"}}]}</script>
+<link rel="canonical" href="https://prewittmediagroup.com/">
 </head>
 <body>
 
 <nav id="nav">
+  <div class="ye-bar ye" role="region" aria-label="Year-end offer"><span><b>Year-end credit sale:</b> an extra 5% off every credit pack, up to 35% off, through Dec 31.</span> <a href="https://listings.prewittmediagroup.com/order-forms/01a24881-3828-722d-a231-81d6c16ac36c">See the packs →</a><button type="button" aria-label="Dismiss" onclick="this.parentElement.remove();try{localStorage.setItem('ye2026','x')}catch(e){}">×</button></div>
   <div class="wrap">
     <a href="#top" class="logo" aria-label="Prewitt Media Group home"><img src="/img/logo-white.png" alt="Prewitt Media Group" width="125" height="48"></a>
     <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
@@ -415,6 +427,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div><b>2</b>Book shoots as usual. The package price comes out of your balance.</div>
         <div><b>3</b>Top up anytime. Bigger bundles get deeper discounts.</div>
       </div>
+      <div class="ye-note ye"><b>Through Dec 31:</b> every credit pack is an extra 5% off (15–35% off instead of 10–30%). <a href="https://listings.prewittmediagroup.com/order-forms/01a24881-3828-722d-a231-81d6c16ac36c">Buy at year-end pricing →</a></div>
       <a class="btn btn-primary" style="margin-top:34px" href="https://listings.prewittmediagroup.com/order-forms/01a24a09-a9b7-7599-a23f-10c0068a13c0">Buy credits →</a>
     </div>
     <div class="credit-table reveal">
@@ -619,5 +632,6 @@ document.getElementById('ask-form').addEventListener('submit',e=>{
 });
 </script>
 <script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_9503480680d64e878c1b26e97c3f7e38"></script>
+<script>(function(){var end=Date.parse('2027-01-01T07:00:00Z'),hide=Date.now()>=end;try{if(localStorage.getItem('ye2026'))document.querySelectorAll('.ye-bar').forEach(function(e){e.remove()})}catch(e){}if(hide)document.querySelectorAll('.ye').forEach(function(e){e.remove()})})();</script>
 </body>
 </html>
