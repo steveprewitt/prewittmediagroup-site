@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prewitt Media Group | Real Estate Photography, Drone, 3D Tours & Video | Colorado Springs</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prewitt Media Group">
+<meta property="og:title" content="Prewitt Media Group | Real Estate Media in Colorado Springs">
+<meta property="og:description" content="HDR photos, drone, Zillow 3D tours, video and reels for Colorado agents and property managers.">
+<meta property="og:url" content="https://prewittmediagroup.com/">
+<meta property="og:image" content="https://prewittmediagroup.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="HDR listing photos, drone aerials, Zillow 3D tours with floor plans, showcase videos and vertical reels for Colorado real estate agents and property managers. Based in Colorado Springs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@mux/mux-player@3"></script>
+<style>
+:root{
+  --ink:#0f1113; --ink-2:#1a1d21; --ink-3:#24282d;
+  --paper:#f5f1ea; --paper-2:#ebe5da;
+  --muted:#8b8f95; --line:rgba(255,255,255,.12); --line-dark:rgba(15,17,19,.12);
+  --dusk:#e9a04b; --dusk-2:#f3c07f;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --r:14px; --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ink);color:#fff;-webkit-font-smoothing:antialiased;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dusk);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.02}
+h2{font-size:clamp(40px,5.5vw,68px)}
+h2 em,h1 em{font-style:italic;color:var(--dusk-2)}
+.lead{font-size:18px;color:#c9ccd0;max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:.2s;cursor:pointer;border:0}
+.btn-primary{background:var(--dusk);color:var(--ink)}
+.btn-primary:hover{background:var(--dusk-2);transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.35);color:#fff;background:rgba(0,0,0,.15);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+section{padding:110px 0}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(15,17,19,.88);backdrop-filter:blur(12px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--serif);font-size:26px;line-height:1}
+.logo span{font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;display:block;color:var(--dusk);margin-top:3px}
+.nav-links{display:flex;gap:30px;align-items:center;font-size:14px;color:#d6d8db}
+.nav-links a:not(.btn):hover{color:#fff}
+.nav-links .btn{padding:10px 18px;font-size:14px}
+.menu-btn{display:none;background:none;border:0;color:#fff;font-size:26px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:0 0 90px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 60%;transform:scale(1.06);animation:drift 22s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,17,19,.55) 0%,rgba(15,17,19,.15) 25%,rgba(15,17,19,.62) 50%,rgba(15,17,19,.96) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(54px,8.4vw,118px);max-width:950px;margin:18px 0 24px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hero-meta{display:flex;gap:40px;margin-top:64px;padding-top:26px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-meta div{font-size:13px;color:#aeb2b7}
+.hero-meta b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;color:#fff;line-height:1.1}
+
+/* services */
+.services{background:var(--paper);color:var(--ink)}
+.services .lead{color:#4a4f55}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:60px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 0 var(--line-dark)}
+.svc .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svc:hover .ph img{transform:scale(1.04)}
+.svc .tag{position:absolute;top:14px;left:14px;background:rgba(15,17,19,.78);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px;font-weight:600}
+.svc .body{padding:24px 24px 28px}
+.svc h3{font-size:30px;margin-bottom:8px}
+.svc p{font-size:15px;color:#4a4f55}
+.svc a.more{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;border-bottom:1.5px solid var(--dusk);padding-bottom:2px}
+
+/* 3D callout */
+.tour-call{margin-top:22px;display:grid;grid-template-columns:1.1fr 1fr;background:var(--ink);color:#fff;border-radius:var(--r);overflow:hidden}
+.tour-call img{width:100%;height:100%;object-fit:cover;min-height:320px}
+.tour-call .txt{padding:48px}
+.tour-call h3{font-size:42px;margin:12px 0 16px}
+.tour-call p{color:#c9ccd0}
+.two-up{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.two-up div{border:1px solid var(--line);border-radius:10px;padding:16px}
+.two-up b{display:block;font-size:15px;margin-bottom:4px}
+.two-up span{font-size:13px;color:#aeb2b7}
+
+/* video */
+.video{background:var(--ink)}
+.video-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center}
+mux-player{--controls-backdrop-color:rgba(0,0,0,.4);--media-accent-color:var(--dusk);aspect-ratio:16/9;width:100%;border-radius:var(--r);overflow:hidden;display:block}
+.video ul{list-style:none;margin-top:26px}
+.video li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;font-size:15px;color:#d6d8db}
+.video li span{color:var(--muted)}
+
+/* portfolio */
+.work{background:var(--ink-2)}
+.work-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:56px}
+.card{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;grid-column:span 2;background:#000}
+.card.wide{grid-column:span 3;aspect-ratio:16/10}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .7s,opacity .4s;opacity:.92}
+.card:hover img{transform:scale(1.05);opacity:1}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.82))}
+.card .info{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}
+.card .info small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dusk-2);font-weight:600}
+.card .info h4{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1;margin-top:4px}
+.card .info span{font-size:13px;color:#c9ccd0}
+.card .arrow{position:absolute;top:16px;right:16px;z-index:2;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--ink);display:grid;place-items:center;font-size:18px;opacity:0;transform:translateY(6px);transition:.3s}
+.card:hover .arrow{opacity:1;transform:none}
+.work-filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
+.work-filters button{border:1px solid var(--line);background:transparent;color:#d6d8db;padding:9px 16px;border-radius:999px;font:600 13px var(--sans);cursor:pointer}
+.work-filters button.on{background:var(--dusk);border-color:var(--dusk);color:var(--ink)}
+.work-grid{margin-top:22px}
+.card.hide{display:none}
+.reels-band{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 32px;border:1px solid var(--line);border-radius:var(--r);flex-wrap:wrap}
+.reels-band h3{font-size:30px}
+.reels-band p{color:#aeb2b7;font-size:15px}
+
+/* strip */
+.strip{display:flex;gap:10px;overflow:hidden;padding:0;background:var(--ink-2)}
+.strip-track{display:flex;gap:10px;animation:scroll 60s linear infinite}
+.strip img{height:260px;width:auto;border-radius:10px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* pricing */
+.pricing{background:var(--paper);color:var(--ink)}
+.pricing .lead{color:#4a4f55}
+.toggle{display:inline-flex;background:var(--paper-2);border-radius:999px;padding:5px;margin:34px 0 40px}
+.toggle button{border:0;background:none;padding:11px 22px;border-radius:999px;font:600 14px var(--sans);color:#4a4f55;cursor:pointer}
+.toggle button.on{background:var(--ink);color:#fff}
+.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pkg{background:#fff;border-radius:var(--r);padding:26px 22px;display:flex;flex-direction:column;border:1px solid var(--line-dark);position:relative}
+.pkg.feature{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pkg .badge{position:absolute;top:-11px;left:22px;background:var(--dusk);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.pkg h4{font-size:15px;font-weight:600;min-height:44px}
+.pkg .amt{font-family:var(--serif);font-size:54px;line-height:1;margin:14px 0 16px}
+.pkg ul{list-style:none;font-size:14px;color:#4a4f55;flex:1}
+.pkg.feature ul{color:#c9ccd0}
+.pkg li{padding:6px 0 6px 22px;position:relative}
+.pkg li::before{content:"";position:absolute;left:2px;top:13px;width:10px;height:2px;background:var(--dusk)}
+.pkg .btn{margin-top:22px;justify-content:center;padding:12px 18px;font-size:14px}
+.pkg .btn-dark{background:var(--ink);color:#fff}
+.pkg.feature .btn-dark{background:var(--dusk);color:var(--ink)}
+.price-note{margin-top:26px;font-size:14px;color:#6a6f75}
+
+/* credits */
+.credits{background:var(--ink)}
+.credits-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:60px;align-items:start}
+.credit-table{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.credit-row{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;padding:16px 22px;border-bottom:1px solid var(--line);font-size:15px;align-items:center}
+.credit-row:last-child{border-bottom:0}
+.credit-row.head{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:var(--ink-2)}
+.credit-row .pct{color:var(--dusk);font-weight:600}
+.credit-row .save{color:#9fd3a5}
+.credit-row.hl{background:rgba(233,160,75,.08)}
+.credit-steps{margin-top:30px;display:grid;gap:14px}
+.credit-steps div{display:flex;gap:16px;align-items:flex-start;color:#c9ccd0;font-size:15px}
+.credit-steps b{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--dusk);line-height:1;min-width:26px}
+
+
+/* property management */
+.pm{background:var(--paper);color:var(--ink)}
+.pm .lead{color:#4a4f55}
+.pm-top{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.pm-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.pm-img img{width:100%;height:100%;object-fit:cover}
+.pm-incl{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.pm-incl span{background:#fff;border:1px solid var(--line-dark);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500}
+.pm-base{margin-top:26px;font-size:15px;color:#4a4f55}
+.pm-base b{font-family:var(--serif);font-weight:400;font-size:44px;color:var(--ink);margin-right:6px}
+.pm .toggle{margin:70px 0 30px}
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.plan{background:#fff;border:1px solid var(--line-dark);border-radius:var(--r);padding:30px 26px;display:flex;flex-direction:column;position:relative}
+.plan.feature{background:var(--ink);color:#fff;border-color:var(--ink)}
+.plan .badge{position:absolute;top:-11px;left:26px;background:var(--dusk);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.plan h4{font-size:15px;font-weight:600}
+.plan .amt{font-family:var(--serif);font-size:56px;line-height:1;margin:14px 0 4px}
+.plan .amt small{font-family:var(--sans);font-size:15px;color:var(--muted);margin-left:4px}
+.plan .per{font-size:14px;color:var(--dusk);font-weight:600;margin-bottom:16px}
+.plan ul{list-style:none;font-size:14px;color:#4a4f55;flex:1}
+.plan.feature ul{color:#c9ccd0}
+.plan li{padding:6px 0 6px 22px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:13px;width:10px;height:2px;background:var(--dusk)}
+.plan .btn{margin-top:22px;justify-content:center;padding:12px 18px;font-size:14px;background:var(--ink);color:#fff}
+.plan.feature .btn{background:var(--dusk);color:var(--ink)}
+@media (max-width:1000px){.pm-top{grid-template-columns:1fr}.plan-grid{grid-template-columns:1fr}}
+
+/* why */
+.why{background:var(--ink-2)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.why-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.why-img img{width:100%;height:100%;object-fit:cover}
+.why-list{margin-top:34px;display:grid;gap:22px}
+.why-list div{padding-left:20px;border-left:2px solid var(--dusk)}
+.why-list b{display:block;font-size:17px;margin-bottom:4px}
+.why-list span{color:#aeb2b7;font-size:15px}
+
+/* cta */
+.final{position:relative;padding:150px 0;text-align:center;overflow:hidden}
+.final .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.final::after{content:"";position:absolute;inset:0;background:rgba(15,17,19,.62)}
+.final .wrap{position:relative;z-index:2}
+.final h2{font-size:clamp(46px,7vw,92px);margin:16px auto 22px;max-width:900px}
+.final .lead{margin:0 auto}
+.final .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.contact-line{margin-top:30px;font-size:15px;color:#d6d8db}
+.contact-line a{border-bottom:1px solid rgba(255,255,255,.35)}
+/* contact form */
+.ask{max-width:640px;margin:44px auto 0;text-align:left;background:rgba(15,17,19,.72);border:1px solid var(--line);border-radius:var(--r);padding:30px;backdrop-filter:blur(8px)}
+.ask h3{font-size:30px;margin-bottom:6px}
+.ask p.sub{color:#c9ccd0;font-size:14px;margin-bottom:20px}
+.ask .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ask label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#d6d8db;margin:0 0 6px}
+.ask .f{margin-bottom:14px}
+.ask input,.ask select,.ask textarea{width:100%;font:inherit;font-size:15px;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:12px 14px;outline:none}
+.ask select option{color:#0f1113}
+.ask input:focus,.ask select:focus,.ask textarea:focus{border-color:var(--dusk)}
+.ask textarea{min-height:110px;resize:vertical}
+.ask .btn{width:100%;justify-content:center;margin-top:4px}
+.ask .fine{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.5}
+.ask .fine a{color:#d6d8db;border-bottom:1px solid rgba(255,255,255,.3)}
+.ask .thanks{display:none;text-align:center;padding:30px 0}
+.ask.sent form{display:none}.ask.sent .thanks{display:block}
+@media (max-width:700px){.ask .row{grid-template-columns:1fr}.ask{padding:22px}}
+
+footer{padding:40px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .price-grid{grid-template-columns:1fr 1fr}
+  .tour-call,.video-grid,.credits-grid,.why-grid{grid-template-columns:1fr}
+  .card,.card.wide{grid-column:span 3}
+}
+@media (max-width:700px){
+  section{padding:80px 0}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--ink);padding:24px;gap:18px;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .svc-grid,.price-grid,.two-up{grid-template-columns:1fr}
+  .card,.card.wide{grid-column:span 6}
+  .tour-call .txt{padding:30px}
+  .credit-row{grid-template-columns:1fr 1fr 1fr;font-size:14px}
+  .credit-row .save{display:none}
+  .hero-meta{gap:26px}
+  .strip img{height:180px}
+}
+.logo img{height:60px;width:auto;display:block;filter:drop-shadow(0 1px 8px rgba(0,0,0,.45))}@media(max-width:700px){.logo img{height:48px}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Prewitt Media Group home"><img src="/img/logo-white.png" alt="Prewitt Media Group" width="125" height="48"></a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#credits">Credits</a>
+      <a href="#rentals">Property Mgmt</a>
+      <a href="#contact">Contact</a>
+      <a href="https://listings.prewittmediagroup.com/portal">Client Login</a>
+      <a class="btn btn-primary" href="https://listings.prewittmediagroup.com/order">Book a Shoot</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg" style="background-image:url('https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-8511c52b-8418-447a-ab25-d084d9898032.jpg')"></div>
+  <div class="wrap">
+    <div class="eyebrow">Real estate media · Colorado Springs &amp; the Front Range</div>
+    <h1>Listing media that makes buyers <em>stop scrolling.</em></h1>
+    <p class="lead">HDR photography, drone aerials, Zillow 3D tours with floor plans, showcase films and vertical reels from a team that knows what moves a listing.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://listings.prewittmediagroup.com/order">Book a Shoot →</a>
+      <a class="btn btn-ghost" href="#pricing">See Pricing</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>$125</b>HDR photo packages from</div>
+      <div><b>Zillow 3D</b>tours + interactive floor plans</div>
+      <div><b data-shoots>1,200+</b>listings shot</div>
+      <div><b>Twilight</b>virtual twilight, no evening shoot</div>
+    </div>
+  </div>
+</header>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <div>
+        <div class="eyebrow">What we shoot</div>
+        <h2>Everything your listing<br>needs, <em>one appointment.</em></h2>
+      </div>
+      <p class="lead">Book photos, drone, 3D and video in a single visit. Everything is delivered on a branded and unbranded property website, ready for MLS, Zillow and social.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ph"><span class="tag">35–50 images</span><img loading="lazy" src="https://cdn.aryeo.com/listings/10406-beckham-st-falcon-co-80831-5565980/resized/large/large-05650e2e-0455-4444-ad24-fba4f4fdb588.jpg" alt="Bright HDR photo of an open-concept great room"></div>
+        <div class="body"><h3>HDR Photography</h3><p>Bright, true-to-life interiors with clean window pulls and straight verticals. 35–40 photos under 3,000 SF, 40–50 over.</p></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><span class="tag">10 images</span><img loading="lazy" src="https://cdn.aryeo.com/listings/8580-forest-line-point-co-80908-5281703/resized/large/large-2e84701e-7b31-4de3-90ca-5e42a04fd179.jpg" alt="Drone aerial of land with Pikes Peak in the background"></div>
+        <div class="body"><h3>Drone Aerials</h3><p>Ten aerial stills that show the lot, the neighborhood and the views. Aerial video comes with our showcase packages. Great for land and acreage.</p></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><span class="tag">Virtual twilight</span><img loading="lazy" src="https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-96c51f65-d5e9-4399-826e-91e377410785.jpg" alt="Twilight exterior of a home among pine trees"></div>
+        <div class="body"><h3>Virtual Twilight</h3><p>Your daytime exteriors turned into glowing dusk shots, with no second appointment and no evening scheduling. The cover photo that stops the scroll. Real twilight shoots are available by request.</p></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><span class="tag">1 minute</span><img loading="lazy" src="https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-a79f38c8-53df-436c-bf71-f8b081b451e2.jpg" alt="Wide exterior of a two-story home at dusk"></div>
+        <div class="body"><h3>Showcase Video</h3><p>A cinematic one-minute film that mixes ground and drone footage. Made for the listing site, YouTube, email and open-house promo.</p><a class="more" href="#video">Watch a sample</a></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><span class="tag">9:16 vertical</span><img loading="lazy" src="https://cdn.aryeo.com/listings/1975-reed-grass-way-colorado-springs-co-80915-2886499/resized/large/large-d1bcafc1-c5f0-4040-8964-590fc3337261.jpg" alt="Kitchen with dark cabinets and a large island"></div>
+        <div class="body"><h3>Vertical Reels</h3><p>A quick walkthrough reel for Instagram, TikTok and Shorts. Want a different format than the standard walkthrough? Just ask.</p><a class="more" href="https://www.instagram.com/steveprewitt/" target="_blank" rel="noopener">See reels on Instagram</a></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><span class="tag">Zillow 3D Home</span><img loading="lazy" src="https://cdn.aryeo.com/listings/6781-s-albion-way-centennial-co-80122-5505003/resized/large/large-372448a2-fffa-45b7-b1a7-4b5d57da786b.jpg" alt="Open kitchen and dining area"></div>
+        <div class="body"><h3>3D Tours</h3><p>A Zillow 3D Home tour built into your Zillow listing, with interactive and black-line floor plans included free with every 3D package.</p><a class="more" href="#tours">Learn more</a></div>
+      </article>
+    </div>
+
+    <div class="tour-call reveal" id="tours">
+      <img loading="lazy" src="https://cdn.aryeo.com/listings/6781-s-albion-way-centennial-co-80122-5505003/resized/large/large-e8d2df83-6b12-4169-9407-b20a228c940f.jpg" alt="Living room in a Centennial home">
+      <div class="txt">
+        <div class="eyebrow">The 3D tour advantage</div>
+        <h3>Let buyers walk through <em>before</em> they book a showing.</h3>
+        <p>Every 3D package includes a Zillow 3D Home tour plus free floor plans, both interactive and black-line. The tour shows up right on your Zillow listing, and you can share the link anywhere. That makes it a great fit for out-of-town buyers, relocations and rental units.</p>
+        <div class="two-up">
+          <div><b>Zillow 3D Home</b><span>A walkthrough tour shown right on your Zillow listing.</span></div>
+          <div><b>Free floor plans</b><span>Interactive and black-line plans with room layouts and dimensions buyers can actually use.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="video" id="video">
+  <div class="wrap video-grid">
+    <div class="reveal">
+      <mux-player playback-id="XgyzjrKYRpZTFG1MX8i3BUa5ctF6bGhn" metadata-video-title="18884 Hilltop Pines Path, Monument" accent-color="#e9a04b" poster="https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-77ecaa25-23b2-4dc5-96e0-87f1e087bd83.jpg"></mux-player>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Showcase film</div>
+      <h2>Sell the <em>feeling,</em> not just the square footage.</h2>
+      <p class="lead" style="margin-top:18px">Our Showcase package: aerial photos and video, HDR photos, a 3D tour with free floor plans, a one-minute showcase video, a reel and virtual twilight, all from one daytime visit.</p>
+      <ul>
+        <li>Aerial photo + video, virtual twilight <span>✓</span></li>
+        <li>HDR photos, 3D tour + free floor plans <span>✓</span></li>
+        <li>1-minute showcase + vertical reel <span>✓</span></li>
+        <li>Under 3,000 SF <span>$650</span></li>
+        <li>Over 3,000 SF <span>$700</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Recent work</div>
+      <h2>Tap into a <em>real</em> listing site.</h2>
+      <p class="lead" style="margin-top:16px">Every shoot is delivered on a single property website with photos, video, 3D tour and map, ready to share. Click any listing to open the full delivery.</p>
+    </div>
+    <div class="work-filters" id="work-filters"></div>
+    <div class="work-grid" id="work-grid"></div>
+    <div style="text-align:center;margin-top:28px"><button class="btn btn-ghost" id="work-more">Show all work</button></div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track" id="strip"></div>
+</div>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Pricing</div>
+      <h2>Simple packages. <em>No surprises.</em></h2>
+      <p class="lead" style="margin-top:16px">Pricing is based on finished square footage. Choose a single service or bundle for the best value.</p>
+    </div>
+    <div class="toggle" role="tablist">
+      <button class="on" data-size="under">Under 3,000 SF</button>
+      <button data-size="over">Over 3,000 SF</button>
+    </div>
+    <div class="price-grid" id="prices"></div>
+    <p class="price-note">Want something not listed, like a different reel format, a land-only drone shoot or a custom bundle? <a href="#contact" style="border-bottom:1px solid">Reach out</a>.</p>
+  </div>
+</section>
+
+<section class="credits" id="credits">
+  <div class="wrap credits-grid">
+    <div class="reveal">
+      <div class="eyebrow">Media credits</div>
+      <h2>Shoot more. <em>Pay less.</em></h2>
+      <p class="lead" style="margin-top:18px">Busy agent or team? Prepay for media credits and save up to 30% on every shoot. Credits work for any package, at any square footage.</p>
+      <div class="credit-steps">
+        <div><b>1</b>Choose a credit bundle that fits your listing volume.</div>
+        <div><b>2</b>Book shoots as usual. The package price comes out of your balance.</div>
+        <div><b>3</b>Top up anytime. Bigger bundles get deeper discounts.</div>
+      </div>
+      <a class="btn btn-primary" style="margin-top:34px" href="https://listings.prewittmediagroup.com/order-forms/01a24a09-a9b7-7599-a23f-10c0068a13c0">Buy credits →</a>
+    </div>
+    <div class="credit-table reveal">
+      <div class="credit-row head"><span>Credits</span><span>Discount</span><span>You pay</span><span class="save">You save</span></div>
+      <div id="credit-rows"></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="pm" id="rentals">
+  <div class="wrap">
+    <div class="pm-top">
+      <div class="reveal">
+        <div class="eyebrow">Property managers &amp; rentals</div>
+        <h2>Fill vacancies <em>faster.</em></h2>
+        <p class="lead" style="margin-top:18px">A turnkey unit package built for property managers: bright photos, a Zillow 3D tour, an interactive floor plan and black-line floor plans for your listings and leasing files, so renters can tour the unit before they ever call. Buy units as you need them, or go monthly and save more.</p>
+        <div class="pm-incl"><span>HDR photos</span><span>Zillow 3D tour</span><span>Free interactive floor plan</span><span>Free black-line floor plans</span><span>Property website</span></div>
+        <p class="pm-base"><b>$225</b>per unit, single shoot (under 3,000 SF)</p>
+      </div>
+      <div class="pm-img reveal"><img loading="lazy" src="https://cdn.aryeo.com/listings/2329-bonfoy-ave-colorado-springs-co-80909-5685330/resized/large/large-e4d5773d-a135-43e0-8d8f-c2924b62f957.jpg" alt="Bright living space in a rental unit"></div>
+    </div>
+
+    <div class="toggle" role="tablist" id="pm-toggle">
+      <button class="on" data-pm="monthly">Monthly plans</button>
+      <button data-pm="packs">Credit packs</button>
+    </div>
+    <div class="plan-grid" id="pm-plans"></div>
+    <p class="price-note">Monthly plans: your payment becomes shoot credit each month, that credit stays good for 12 months, and any extra shoots are billed at your plan rate. Credit packs are paid up front and good for 12 months; units over 3,000 SF use $325 in credit. Need aerials, video or a larger property? Those book at regular package pricing.</p>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap why-grid">
+    <div class="why-img reveal"><img loading="lazy" src="https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-f0c0eb92-48d1-4102-9a38-d1d5354cdc6c.jpg" alt="Twilight exterior with landscaped yard"></div>
+    <div class="reveal">
+      <div class="eyebrow">Why Prewitt Media Group</div>
+      <h2>Built by people who <em>sell</em> real estate.</h2>
+      <div class="why-list">
+        <div><b>Broker-owned, agent-minded</b><span>Prewitt Media Group is owned by a Colorado real estate broker licensed since 2005, so we know what agents need from their media and what buyers actually look for. Every shoot follows that playbook, whoever is behind the camera.</span></div>
+        <div><b>One visit, every format</b><span>Photos, drone, 3D, film and reels from a single appointment, so there's less scheduling for you, your sellers and your tenants.</span></div>
+        <div><b>Built for the portals and for you</b><span>MLS-ready stills, a Zillow 3D tour with free floor plans, and a shareable property website for every listing.</span></div>
+        <div><b>Local to the Front Range</b><span>Based in Colorado Springs, serving Monument, Falcon, the Pikes Peak region and the Denver metro.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="bg" style="background-image:url('https://cdn.aryeo.com/listings/10406-beckham-st-falcon-co-80831-5565980/resized/large/large-2c844673-7893-4494-8471-cd7c90f29802.jpg')"></div>
+  <div class="wrap">
+    <div class="eyebrow">Let's get it listed</div>
+    <h2>Your next listing deserves <em>better media.</em></h2>
+    <p class="lead">Book online, or reach out with questions about packages, credits or a custom shoot.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://listings.prewittmediagroup.com/order">Book a Shoot →</a>
+      <a class="btn btn-ghost" href="tel:+17192124400">Call 719-212-4400</a>
+    </div>
+    <p class="contact-line"><a href="mailto:team@prewittmediagroup.com">team@prewittmediagroup.com</a> · 719-212-4400 · Colorado Springs, CO</p>
+    <div class="ask" id="ask">
+      <form id="ask-form" name="pmg-contact" autocomplete="on">
+        <h3>Questions or a custom shoot?</h3>
+        <p class="sub">Tell us about the property and we'll get back to you within one business day.</p>
+        <div class="row">
+          <div class="f"><label for="ask-name">Name</label><input id="ask-name" name="name" type="text" required autocomplete="name"></div>
+          <div class="f"><label for="ask-company">Brokerage or company</label><input id="ask-company" name="company_name" type="text" autocomplete="organization"></div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="ask-email">Email</label><input id="ask-email" name="email" type="email" required autocomplete="email"></div>
+          <div class="f"><label for="ask-phone">Phone</label><input id="ask-phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="f"><label for="ask-service">What do you need?</label>
+          <select id="ask-service" name="service">
+            <option>Listing photos and media</option>
+            <option>Drone or land shoot</option>
+            <option>Showcase video or reels</option>
+            <option>Rental or property management units</option>
+            <option>Media credits for my team</option>
+            <option>Something custom</option>
+          </select></div>
+        <div class="f"><label for="ask-message">Property address and details</label><textarea id="ask-message" name="message" placeholder="Address, square footage, timing, anything special"></textarea></div>
+        <button class="btn btn-primary" type="submit">Send →</button>
+        <p class="fine">By sending this you agree that Prewitt Media Group may contact you by email or phone about your request. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+      </form>
+      <div class="thanks"><h3>Thanks, we got it.</h3><p class="sub">We'll reach out within one business day. Need it sooner? Call <a href="tel:+17192124400">719-212-4400</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Prewitt Media Group · 6547 N Academy Blvd #2277, Colorado Springs, CO 80918</span>
+    <span><a href="https://listings.prewittmediagroup.com/portal">Client Login</a> · <a href="https://listings.prewittmediagroup.com/order">Book</a> · <a href="https://www.instagram.com/steveprewitt/" target="_blank" rel="noopener">Instagram</a> · <a href="/privacy-policy/">Privacy</a> · <a href="/terms/">Terms</a></span>
+  </div>
+</footer>
+
+<script>
+const PRICES={
+  under:[
+    {n:"HDR Photos",p:125,i:["35–40 HDR photos","MLS + web sizes","Property website"]},
+    {n:"HDR Photos & Reel",p:200,i:["35–40 HDR photos","Vertical walkthrough reel"]},
+    {n:"HDR Photos & 3D Tour",p:225,i:["35–40 HDR photos","Zillow 3D tour + free floor plans"]},
+    {n:"Aerial, HDR & Reel",p:375,i:["10 aerial photos","35–40 HDR photos","Vertical reel"]},
+    {n:"Aerial, HDR & 3D Tour",p:400,i:["10 aerial photos","35–40 HDR photos","Zillow 3D tour + free floor plans"],b:"Most popular"},
+    {n:"The Showcase",p:650,i:["Aerial photos + video","35–40 HDR photos","Zillow 3D tour + free floor plans","1-min showcase video","Vertical reel","Virtual twilight photos"],f:1,b:"Signature"},
+    {n:"Real Twilight Showcase",p:750,i:["Everything in The Showcase","Real twilight aerial photos + video","Separate dusk appointment"],b:"By request"},
+    {n:"Aerial Photos Only",p:200,i:["10 aerial photos","Great for land + acreage"]}
+  ],
+  over:[
+    {n:"HDR Photos",p:175,i:["40–50 HDR photos","MLS + web sizes","Property website"]},
+    {n:"HDR Photos & Reel",p:250,i:["40–50 HDR photos","Vertical walkthrough reel"]},
+    {n:"HDR Photos & 3D Tour",p:325,i:["40–50 HDR photos","Zillow 3D tour + free floor plans"]},
+    {n:"Aerial, HDR & Reel",p:425,i:["10 aerial photos","40–50 HDR photos","Vertical reel"]},
+    {n:"Aerial, HDR & 3D Tour",p:450,i:["10 aerial photos","40–50 HDR photos","Zillow 3D tour + free floor plans"],b:"Most popular"},
+    {n:"The Showcase",p:700,i:["Aerial photos + video","40–50 HDR photos","Zillow 3D tour + free floor plans","1-min showcase video","Vertical reel","Virtual twilight photos"],f:1,b:"Signature"},
+    {n:"Real Twilight Showcase",p:800,i:["Everything in The Showcase","Real twilight aerial photos + video","Separate dusk appointment"],b:"By request"},
+    {n:"Aerial Photos Only",p:200,i:["10 aerial photos","Great for land + acreage"]}
+  ]
+};
+const BOOK="https://listings.prewittmediagroup.com/order";
+function renderPrices(size){
+  document.getElementById('prices').innerHTML=PRICES[size].map(k=>`
+    <div class="pkg${k.f?' feature':''}">${k.b?`<span class="badge">${k.b}</span>`:''}
+      <h4>${k.n}</h4><div class="amt">$${k.p}</div>
+      <ul>${k.i.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <a class="btn btn-dark" href="${BOOK}">Book this</a>
+    </div>`).join('');
+}
+document.querySelectorAll('.pricing .toggle button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.pricing .toggle button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');renderPrices(b.dataset.size);
+});
+renderPrices('under');
+
+const CREDITS=[[500,10],[1000,15],[2000,15],[2500,25],[3500,25],[4000,30],[5000,30]];
+const f=n=>'$'+n.toLocaleString();
+document.getElementById('credit-rows').innerHTML=CREDITS.map(([c,d])=>{
+  const pay=c*(1-d/100);
+  return `<div class="credit-row${c===4000?' hl':''}"><span>${f(c)}</span><span class="pct">${d}% off</span><span><b>${f(pay)}</b></span><span class="save">${f(c-pay)}</span></div>`;
+}).join('');
+
+
+const PM={
+  monthly:[
+    {n:"Starter",u:4,p:720,link:"https://square.link/u/Jr2WPImm",i:["$720 in monthly credit","About 4 units under 3,000 SF","$260 per unit over 3,000 SF","Extra shoots at your plan rate","Credit good for 12 months"]},
+    {n:"Growth",u:8,p:1320,link:"https://square.link/u/tvFyQEGS",i:["$1,320 in monthly credit","About 8 units under 3,000 SF","$240 per unit over 3,000 SF","Extra shoots at your plan rate","Priority scheduling","Credit good for 12 months"],f:1,b:"Most popular"},
+    {n:"Portfolio",u:15,p:2250,link:"https://square.link/u/GNnzu9XU",i:["$2,250 in monthly credit","About 15 units under 3,000 SF","$215 per unit over 3,000 SF","Extra shoots at your plan rate","First-in-line scheduling","Credit good for 12 months"],b:"Best value"}
+  ],
+  packs:[
+    {n:"Starter Pack",u:5,p:1000,c:1125,i:["5 units under 3,000 SF","Use within 12 months","Book any time"]},
+    {n:"Growth Pack",u:10,p:1850,c:2250,i:["10 units under 3,000 SF","Use within 12 months","Book any time"]},
+    {n:"Portfolio Pack",u:22,p:3500,c:5000,i:["About 22 units under 3,000 SF","Use within 12 months","Priority scheduling"],f:1,b:"Best value"}
+  ]
+};
+function renderPM(k){
+  document.getElementById('pm-plans').innerHTML=PM[k].map(x=>`
+    <div class="plan${x.f?' feature':''}">${x.b?`<span class="badge">${x.b}</span>`:''}
+      <h4>${x.n}</h4>
+      <div class="amt">$${x.p.toLocaleString()}${k==='monthly'?'<small>/mo</small>':''}</div>
+      <div class="per">${x.c?`$${x.c.toLocaleString()} in credit · save ${Math.round((1-x.p/x.c)*100)}%`:`$${Math.round(x.p/x.u)} per unit · save ${Math.round((1-x.p/(x.u*225))*100)}%`}</div>
+      <ul>${x.i.map(i=>`<li>${i}</li>`).join('')}</ul>
+      <a class="btn" href="${k==='monthly'?x.link:'https://listings.prewittmediagroup.com/order-forms/01a1e115-0889-7159-bacb-6c88c00278da'}" target="_blank" rel="noopener">${k==='monthly'?'Start a plan':'Buy this pack'}</a>
+    </div>`).join('');
+}
+document.querySelectorAll('#pm-toggle button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#pm-toggle button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');renderPM(b.dataset.pm);
+});
+renderPM('monthly');
+
+const WORK=[{"t": "Bradford Heights", "c": "Colorado Springs, CO", "l": "Twilight \u00b7 Aerial \u00b7 Video", "k": ["twilight", "luxury"], "i": "https://cdn.aryeo.com/listings/4660-bradford-heights-colorado-springs-co-80906-26177151/resized/large/large-019f0b58-5eb4-73c3-bb32-0b0604e3cf1a.jpeg", "u": "https://listings.prewittmediagroup.com/sites/4660-bradford-heights-colorado-springs-co-80906-26177151/unbranded", "f": 1}, {"t": "Hilltop Pines Path", "c": "Monument, CO", "l": "Twilight \u00b7 Aerial \u00b7 Video", "k": ["twilight", "luxury"], "i": "https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-77ecaa25-23b2-4dc5-96e0-87f1e087bd83.jpg", "u": "https://listings.prewittmediagroup.com/sites/dvgbpbn/unbranded", "f": 1}, {"t": "W Schidler Street", "c": "Cripple Creek, CO", "l": "Twilight \u00b7 Aerial \u00b7 Mountain", "k": ["twilight", "mountain"], "i": "https://cdn.aryeo.com/listings/400-w-schidler-st-cripple-creek-co-80813-11593743/resized/large/large-0191d825-2429-7208-8885-c05c6c801366.jpeg", "u": "https://listings.prewittmediagroup.com/sites/400-w-schidler-st-cripple-creek-co-80813-11593743/unbranded", "f": 1}, {"t": "E Eaton Avenue", "c": "Cripple Creek, CO", "l": "Twilight \u00b7 Aerial", "k": ["twilight", "mountain"], "i": "https://cdn.aryeo.com/listings/225-e-eaton-ave-cripple-creek-co-80813-21034216/resized/large/large-019b12fe-c63e-72c9-a9b5-ca4741a0bd2b.jpeg", "u": "https://listings.prewittmediagroup.com/sites/225-e-eaton-ave-cripple-creek-co-80813-21034216/unbranded", "f": 0}, {"t": "Bluestem Drive", "c": "Colorado Springs, CO", "l": "Twilight \u00b7 HDR", "k": ["twilight"], "i": "https://cdn.aryeo.com/listings/5358-bluestem-dr-colorado-springs-co-80917-29943858/resized/large/large-01a13b31-3d08-72bf-ac5b-64e93eab730e.jpeg", "u": "https://listings.prewittmediagroup.com/sites/5358-bluestem-dr-colorado-springs-co-80917-29943858/unbranded", "f": 0}, {"t": "15304 Pole Pine Point", "c": "Colorado Springs, CO", "l": "Luxury \u00b7 HDR \u00b7 Aerial", "k": ["luxury"], "i": "https://cdn.aryeo.com/listings/15304-pole-pine-point-colorado-springs-co-80908-15493303/resized/large/large-01964b53-7536-735b-ae6a-5b664a828292.jpeg", "u": "https://listings.prewittmediagroup.com/sites/15304-pole-pine-point-colorado-springs-co-80908-15493303/unbranded", "f": 1}, {"t": "16104 Pole Pine Point", "c": "Colorado Springs, CO", "l": "Luxury \u00b7 HDR \u00b7 Aerial", "k": ["luxury"], "i": "https://cdn.aryeo.com/listings/16104-pole-pine-point-colorado-springs-co-80908-16920064/resized/large/large-01976a2c-edaa-71fd-8739-cf5c6cd40960.jpeg", "u": "https://listings.prewittmediagroup.com/sites/16104-pole-pine-point-colorado-springs-co-80908-16920064/unbranded", "f": 0}, {"t": "Mining Way", "c": "Monument, CO", "l": "HDR \u00b7 Aerial", "k": ["luxury"], "i": "https://cdn.aryeo.com/listings/17796-mining-way-monument-co-80132-28634788/resized/large/large-01a089a7-1a83-730d-9a37-d63b62aebb73.jpeg", "u": "https://listings.prewittmediagroup.com/sites/17796-mining-way-monument-co-80132-28634788/unbranded", "f": 0}, {"t": "Conestoga Creek Road", "c": "Florissant, CO", "l": "HDR \u00b7 Aerial \u00b7 Mountain", "k": ["mountain", "luxury"], "i": "https://cdn.aryeo.com/listings/658-conestoga-creek-rd-florissant-co-80816-25807600/resized/large/large-019ec1ca-34b5-7121-9661-33c1c9cbc6da.jpeg", "u": "https://listings.prewittmediagroup.com/sites/658-conestoga-creek-rd-florissant-co-80816-25807600/unbranded", "f": 0}, {"t": "Scrub Oak Road", "c": "Manitou Springs, CO", "l": "HDR \u00b7 Aerial \u00b7 Mountain", "k": ["mountain", "luxury"], "i": "https://cdn.aryeo.com/listings/745-scrub-oak-rd-manitou-springs-co-80829-21979146/resized/large/large-019c2ee4-2c2a-7273-9705-c0cf6a41323b.jpeg", "u": "https://listings.prewittmediagroup.com/sites/745-scrub-oak-rd-manitou-springs-co-80829-21979146/unbranded", "f": 0}, {"t": "Pennys Peak View", "c": "Calhan, CO", "l": "Land \u00b7 Drone", "k": ["land"], "i": "https://cdn.aryeo.com/listings/3005-3125-pennys-peak-vw-calhan-co-80808-17227406/resized/large/large-0197a5be-9f27-7003-b478-a7b51285a050.jpeg", "u": "https://listings.prewittmediagroup.com/sites/3005-3125-pennys-peak-vw-calhan-co-80808-17227406/unbranded", "f": 1}, {"t": "Slocum Road", "c": "Peyton, CO", "l": "Land \u00b7 Drone", "k": ["land"], "i": "https://cdn.aryeo.com/listings/2350-slocum-rd-peyton-co-80831-5177963/resized/large/large-9bc6416e-2a58-4aa4-b0b1-39e644b7dede.jpg", "u": "https://listings.prewittmediagroup.com/sites/2350-slocum-rd-peyton-co-80831-5177963/unbranded", "f": 0}, {"t": "Forest Line Point", "c": "Colorado Springs, CO", "l": "Land \u00b7 Drone", "k": ["land"], "i": "https://cdn.aryeo.com/listings/8580-forest-line-point-co-80908-5281703/resized/large/large-85ae5319-ef69-4bb4-8e1e-d68d82957568.jpg", "u": "https://listings.prewittmediagroup.com/sites/drwpwgx/unbranded", "f": 0}, {"t": "Wahsatch Ridge Point", "c": "Colorado Springs, CO", "l": "Rental \u00b7 HDR \u00b7 3D \u00b7 Floor Plans", "k": ["rentals"], "i": "https://cdn.aryeo.com/listings/848-wahsatch-ridge-point-colorado-springs-co-80903-30720291/resized/large/large-01a1bd25-ee02-732b-a460-ad233190082e.jpeg", "u": "https://listings.prewittmediagroup.com/sites/848-wahsatch-ridge-point-colorado-springs-co-80903-30720291/unbranded", "f": 1}, {"t": "Scotchbroom Point", "c": "Colorado Springs, CO", "l": "Rental \u00b7 HDR \u00b7 3D \u00b7 Floor Plans", "k": ["rentals"], "i": "https://cdn.aryeo.com/listings/2728-scotchbroom-point-colorado-springs-co-80910-29958950/resized/large/large-01a161df-3897-7399-878f-46ef78902bd4.jpeg", "u": "https://listings.prewittmediagroup.com/sites/2728-scotchbroom-point-colorado-springs-co-80910-29958950/unbranded", "f": 0}, {"t": "Farragut Avenue Duplex", "c": "Colorado Springs, CO", "l": "Duplex \u00b7 HDR \u00b7 3D", "k": ["rentals", "commercial"], "i": "https://cdn.aryeo.com/listings/1029-farragut-ave-colorado-springs-co-80909-10784186/resized/large/large-0192787b-e085-73fc-aff0-3dd9b05923e7.jpeg", "u": "https://listings.prewittmediagroup.com/sites/1029-farragut-ave-colorado-springs-co-80909-10784186/unbranded", "f": 0}, {"t": "Moorcroft Drive", "c": "Peyton, CO", "l": "Rental \u00b7 HDR \u00b7 3D \u00b7 Floor Plans", "k": ["rentals"], "i": "https://cdn.aryeo.com/listings/10092-moorcroft-dr-peyton-co-80831-28092981/resized/large/large-01a058d9-1f5e-7352-860b-cefe5a94dcb4.jpeg", "u": "https://listings.prewittmediagroup.com/sites/10092-moorcroft-dr-peyton-co-80831-28092981/unbranded", "f": 0}, {"t": "Vista Azul Heights", "c": "Colorado Springs, CO", "l": "Rental \u00b7 HDR \u00b7 3D \u00b7 Floor Plans", "k": ["rentals"], "i": "https://cdn.aryeo.com/listings/8791-vista-azul-hts-colorado-springs-co-80924-26738397/resized/large/large-019f63e5-70c5-709e-9ac6-21613a45a42d.jpeg", "u": "https://listings.prewittmediagroup.com/sites/8791-vista-azul-hts-colorado-springs-co-80924-26738397/unbranded", "f": 0}, {"t": "S Corona Avenue", "c": "Colorado Springs, CO", "l": "Rental \u00b7 HDR \u00b7 3D \u00b7 Floor Plans", "k": ["rentals"], "i": "https://cdn.aryeo.com/listings/2014-s-corona-ave-colorado-springs-co-80905-27563508/resized/large/large-01a01079-4e29-7358-bacf-7422dab2bd2c.jpeg", "u": "https://listings.prewittmediagroup.com/sites/2014-s-corona-ave-colorado-springs-co-80905-27563508/unbranded", "f": 0}, {"t": "Grissom Drive", "c": "Colorado Springs, CO", "l": "Airbnb \u00b7 HDR \u00b7 Styled Interiors", "k": ["airbnb"], "i": "https://cdn.aryeo.com/listings/857-grissom-dr-colorado-springs-co-80915-11252843/resized/large/large-0191755b-a6ec-73c0-bed5-dc66ae39f763.jpeg", "u": "https://listings.prewittmediagroup.com/sites/857-grissom-dr-colorado-springs-co-80915-11252843/unbranded", "f": 0}, {"t": "Yuma Street", "c": "Colorado Springs, CO", "l": "Airbnb \u00b7 HDR \u00b7 Styled Interiors", "k": ["airbnb"], "i": "https://cdn.aryeo.com/listings/1508-yuma-st-colorado-springs-co-80909-27099051/resized/large/large-019f9ef5-8b4c-71c9-80f0-d59f0cc9ee43.jpeg", "u": "https://listings.prewittmediagroup.com/sites/1508-yuma-st-colorado-springs-co-80909-27099051/unbranded", "f": 0}, {"t": "Busch Avenue #101", "c": "Colorado Springs, CO", "l": "Airbnb \u00b7 HDR \u00b7 Styled Interiors", "k": ["airbnb"], "i": "https://cdn.aryeo.com/listings/2511-busch-ave-101-colorado-springs-co-80904-28314888/resized/large/large-01a049da-2f90-70a7-bb3d-fe7d4c882e5a.jpeg", "u": "https://listings.prewittmediagroup.com/sites/2511-busch-ave-101-colorado-springs-co-80904-28314888/unbranded", "f": 0}, {"t": "N Chestnut Street", "c": "Colorado Springs, CO", "l": "Airbnb \u00b7 HDR \u00b7 Styled Interiors", "k": ["airbnb"], "i": "https://cdn.aryeo.com/listings/2313-n-chestnut-st-colorado-springs-co-80907-29413594/resized/large/large-01a0e8d2-8a2d-716a-b723-ae9231ca0014.jpeg", "u": "https://listings.prewittmediagroup.com/sites/2313-n-chestnut-st-colorado-springs-co-80907-29413594/unbranded", "f": 0}, {"t": "W Colorado Avenue", "c": "Colorado Springs, CO", "l": "Commercial \u00b7 HDR \u00b7 Aerial", "k": ["commercial"], "i": "https://cdn.aryeo.com/listings/516-w-colorado-ave-colorado-springs-co-80905-3050474/resized/large/large-95458aa5-34cf-459a-a8bc-c58c84b95ece.jpg", "u": "https://listings.prewittmediagroup.com/sites/516-w-colorado-ave-colorado-springs-co-80905-3050474/unbranded", "f": 1}, {"t": "E Bijou Street", "c": "Downtown Colorado Springs", "l": "Commercial \u00b7 Retail", "k": ["commercial"], "i": "https://cdn.aryeo.com/listings/123-e-bijou-st-colorado-springs-co-80903-11556349/resized/large/large-0191c81b-98a6-72c9-8ac3-8776259be32a.jpeg", "u": "https://listings.prewittmediagroup.com/sites/123-e-bijou-st-colorado-springs-co-80903-11556349/unbranded", "f": 0}, {"t": "Busch Avenue", "c": "Colorado Springs, CO", "l": "Commercial \u00b7 Aerial", "k": ["commercial"], "i": "https://cdn.aryeo.com/listings/2110-busch-ave-colorado-springs-co-80904-19543384/resized/large/large-01999cbb-ec17-7267-8bb6-81fad34840de.jpeg", "u": "https://listings.prewittmediagroup.com/sites/2110-busch-ave-colorado-springs-co-80904-19543384/unbranded", "f": 0}, {"t": "S U.S. Highway 85", "c": "Fountain, CO", "l": "Commercial \u00b7 Aerial", "k": ["commercial"], "i": "https://cdn.aryeo.com/listings/6436s-s-us-hwy-85-87-fountain-co-80817-23031106/resized/large/large-019d020b-643a-7262-bc2e-94fe9641a968.jpeg", "u": "https://listings.prewittmediagroup.com/sites/6436s-s-us-hwy-85-87-fountain-co-80817-23031106/unbranded", "f": 0}, {"t": "Baldridge View", "c": "Colorado Springs, CO", "l": "Commercial \u00b7 Aerial \u00b7 Video", "k": ["commercial"], "i": "https://cdn.aryeo.com/listings/165-baldridge-view-colorado-springs-co-80916-19309682/resized/large/large-01996841-a078-728d-8b4a-f50bf4cd3764.jpeg", "u": "https://listings.prewittmediagroup.com/sites/165-baldridge-view-colorado-springs-co-80916-19309682/unbranded", "f": 0}, {"t": "W Colorado Avenue", "c": "Colorado Springs, CO", "l": "Commercial \u00b7 Aerial", "k": ["commercial"], "i": "https://cdn.aryeo.com/listings/2518-w-colorado-ave-colorado-springs-co-80904-14319753/resized/large/large-01955424-6989-7308-8def-70c365869ca1.jpeg", "u": "https://listings.prewittmediagroup.com/sites/2518-w-colorado-ave-colorado-springs-co-80904-14319753/unbranded", "f": 0}, {"t": "Beckham Street", "c": "Falcon, CO", "l": "HDR \u00b7 Aerial \u00b7 Video", "k": ["residential"], "i": "https://cdn.aryeo.com/listings/10406-beckham-st-falcon-co-80831-5565980/resized/large/large-0534feec-4a5f-419a-b970-2833a30d64e9.jpg", "u": "https://listings.prewittmediagroup.com/sites/dojgran/unbranded", "f": 1}, {"t": "Eliot Street", "c": "Denver, CO", "l": "HDR \u00b7 Aerial \u00b7 Video", "k": ["residential"], "i": "https://cdn.aryeo.com/listings/2211-eliot-st-denver-co-80211-22337665/resized/large/large-019c7bec-aea2-709c-a955-84cfd5a53545.jpeg", "u": "https://listings.prewittmediagroup.com/sites/2211-eliot-st-denver-co-80211-22337665/unbranded", "f": 0}, {"t": "S Albion Way", "c": "Centennial, CO", "l": "HDR \u00b7 Video", "k": ["residential"], "i": "https://cdn.aryeo.com/listings/6781-s-albion-way-centennial-co-80122-5505003/resized/large/large-1cd09fa3-e048-426d-9331-1d52e4af88c5.jpg", "u": "https://listings.prewittmediagroup.com/sites/drwvxow/unbranded", "f": 0}, {"t": "Reed Grass Way", "c": "Colorado Springs, CO", "l": "HDR \u00b7 Video", "k": ["residential", "rentals"], "i": "https://cdn.aryeo.com/listings/1975-reed-grass-way-colorado-springs-co-80915-2886499/resized/large/large-782a02f5-dcab-45ab-b9c8-73c589e3a09a.jpg", "u": "https://listings.prewittmediagroup.com/sites/yolbbra/unbranded", "f": 0}, {"t": "Bonfoy Avenue", "c": "Colorado Springs, CO", "l": "HDR \u00b7 Video", "k": ["residential"], "i": "https://cdn.aryeo.com/listings/2329-bonfoy-ave-colorado-springs-co-80909-5685330/resized/large/large-568ba9c7-cf9d-4d6e-a764-3e47b87a05f6.jpg", "u": "https://listings.prewittmediagroup.com/sites/dwlqjjg/unbranded", "f": 0}];
+const CATS=[["featured","Featured"],["twilight","Twilight"],["luxury","Luxury"],["mountain","Mountain"],["land","Land"],["rentals","Rentals"],["airbnb","Airbnb & Vacation"],["commercial","Commercial & Multifamily"],["residential","Residential"],["all","All"]];
+let workCat="featured";
+function renderWork(){
+  const list=WORK.filter(w=>workCat==="all"||(workCat==="featured"?w.f:w.k.includes(workCat)));
+  const reel=`<a class="card" href="https://www.instagram.com/steveprewitt/" target="_blank" rel="noopener"><img loading="lazy" src="https://cdn.aryeo.com/listings/10406-beckham-st-falcon-co-80831-5565980/resized/large/large-30977d66-3f14-4ebd-b5aa-c742df1243d8.jpg" alt="Kitchen and great room"><span class="arrow">↗</span><div class="info"><small>Vertical reels</small><h4>See the reels</h4><span>@steveprewitt on Instagram</span></div></a>`;
+  document.getElementById("work-grid").innerHTML=list.map(w=>`<a class="card" href="${w.u}" target="_blank" rel="noopener"><img loading="lazy" src="${w.i}" alt="${w.t}, ${w.c}"><span class="arrow">↗</span><div class="info"><small>${w.l}</small><h4>${w.t}</h4><span>${w.c}</span></div></a>`).join("")+(workCat==="featured"||workCat==="all"?reel:"");
+  document.getElementById("work-filters").innerHTML=CATS.map(([k,n])=>`<button class="${k===workCat?"on":""}" data-k="${k}">${n}</button>`).join("");
+  document.querySelectorAll("#work-filters button").forEach(b=>b.onclick=()=>{workCat=b.dataset.k;renderWork();});
+  document.getElementById("work-more").style.display=workCat==="featured"?"":"none";
+}
+document.getElementById("work-more").onclick=()=>{workCat="all";renderWork();};
+renderWork();
+
+const STRIP=["https://cdn.aryeo.com/listings/10406-beckham-st-falcon-co-80831-5565980/resized/large/large-dfeeaddf-74e7-4aa7-aeb8-5a0246f72551.jpg","https://cdn.aryeo.com/listings/6781-s-albion-way-centennial-co-80122-5505003/resized/large/large-79e1bc74-9ef0-4763-99b4-0b66ce9f26e4.jpg","https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-cd570c41-4331-409c-994f-9d19e0c9a9b5.jpg","https://cdn.aryeo.com/listings/2329-bonfoy-ave-colorado-springs-co-80909-5685330/resized/large/large-e4d5773d-a135-43e0-8d8f-c2924b62f957.jpg","https://cdn.aryeo.com/listings/8580-forest-line-point-co-80908-5281703/resized/large/large-5f95e346-267a-4457-8aab-a501584382a9.jpg","https://cdn.aryeo.com/listings/10406-beckham-st-falcon-co-80831-5565980/resized/large/large-b9e282cd-4126-46ff-9c9c-9578e1252574.jpg","https://cdn.aryeo.com/listings/18884-hilltop-pines-path-monument-co-80132-3073427/resized/large/large-56cb4291-48cc-4a2e-949f-70a904695f38.jpg","https://cdn.aryeo.com/listings/1975-reed-grass-way-colorado-springs-co-80915-2886499/resized/large/large-05c42c89-5bd1-4148-94ac-c931ebae6d43.jpg"];
+document.getElementById('strip').innerHTML=[...STRIP,...STRIP].map(u=>`<img loading="lazy" src="${u}" alt="">`).join('');
+
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('ask-form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target, btn=f.querySelector('button[type=submit]');
+  const data=Object.fromEntries(new FormData(f).entries());
+  data.page=location.href;
+  btn.disabled=true; btn.textContent='Sending…';
+  fetch('https://services.leadconnectorhq.com/hooks/d4k5amnbLMv1I71bYfzg/webhook-trigger/914bc92d-b590-4ed1-94d5-1a6cfe443280',{
+    method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),keepalive:true
+  }).catch(()=>{}).finally(()=>document.getElementById('ask').classList.add('sent'));
+});
+</script>
+<script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_9503480680d64e878c1b26e97c3f7e38"></script>
+</body>
+</html>
